@@ -1,1 +1,7 @@
 @import "tailwindcss";
+@theme {
+    --color-brand-navy: #292663; /* RGB 41/38/99 */
+    --color-brand-cyan: #25B6D1; /* RGB 37/182/209 */
+    --color-brand-gray: #58595B; /* RGB 88/89/91 */
+    --font-sans: var(--font-diavlo), ui-sans-serif, system-ui, sans-serif;
+  }
