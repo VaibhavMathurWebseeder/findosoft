@@ -1,11 +1,20 @@
-import Footer from "./components/footer";
+import AudienceStrip from "./components/audienceStrip";
+import Banner from "./components/banner";
+import FeatureGrid from "./components/featureGrid";
+
 import Hero from "./components/hero";
-import Navbar from "./components/navbar";
+import UxShowcase from "./components/uxShowcase";
+import HowItWorks from "./components/working";
 
 export default function Home() {
   return (
     <div>
-<Hero/>
+      <Hero />
+      <AudienceStrip />
+      <FeatureGrid />
+      <UxShowcase/>
+      <HowItWorks/>
+      <Banner/>
     </div>
   );
 }

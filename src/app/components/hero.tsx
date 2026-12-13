@@ -1,13 +1,22 @@
-import DashboardPreview from "./dashboardPreview"
+import DashboardPreview from "./dashboardPreview";
 
 const SIGNUP_URL = "https://erp.findosoft.com/signup";
 const LOGIN_URL = "https://erp.findosoft.com/login";
 
-const MICRO = ["1-company free trial included", "No credit card required", "Ready in 2 minutes"];
+const MICRO = [
+  "1-company free trial included",
+  "No credit card required",
+  "Ready in 2 minutes",
+];
 
 function Check() {
   return (
-    <svg className="h-4 w-4 shrink-0 text-brand-cyan" viewBox="0 0 20 20" fill="currentColor" aria-hidden>
+    <svg
+      className="h-4 w-4 shrink-0 text-brand-cyan"
+      viewBox="0 0 20 20"
+      fill="currentColor"
+      aria-hidden
+    >
       <path
         fillRule="evenodd"
         d="M16.7 5.3a1 1 0 010 1.4l-7.5 7.5a1 1 0 01-1.4 0L3.3 9.7a1 1 0 011.4-1.4l3.8 3.8 6.8-6.8a1 1 0 011.4 0z"
@@ -34,13 +43,15 @@ export default function Hero() {
           </span>
 
           <h1 className="mt-6 text-3xl font-bold leading-tight tracking-tight text-brand-navy sm:text-4xl lg:text-5xl">
-            Run Your Entire Business &mdash; From B2B Invoicing &amp; Stock Batches to B2C POS
-            &mdash; <span className="text-brand-cyan">In One Place.</span>
+            Run Your Entire Business &mdash; From B2B Invoicing &amp; Stock
+            Batches to B2C POS &mdash;{" "}
+            <span className="text-brand-cyan">In One Place.</span>
           </h1>
 
           <p className="mt-6 max-w-xl text-base leading-7 text-brand-gray sm:text-lg">
-            findoSoft unifies inventory, batch &amp; expiry tracking, B2B/proforma billing, retail
-            POS, vendor purchases, accounting, and full audit trails in one fast cloud workspace.
+            findoSoft unifies inventory, batch &amp; expiry tracking,
+            B2B/proforma billing, retail POS, vendor purchases, accounting, and
+            full audit trails in one fast cloud workspace.
           </p>
 
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
