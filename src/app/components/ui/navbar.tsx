@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import logo from "../Images/logo-full.svg"
+import logo from '../../Images/logo-full.svg'
 import { useEffect, useState } from "react";
 
 const NAV_LINKS = [

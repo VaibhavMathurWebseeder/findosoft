@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
-import logo from "../Images/logo-full.svg"
-import icon from "../Images/logo-icon.svg"
+
+import icon from "../../Images/logo-icon.svg"
 
 // TODO: replace with real contact details
 const SUPPORT_EMAIL = "support@findosoft.com";
