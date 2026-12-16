@@ -168,7 +168,7 @@ export default function AuditDemo() {
                     aria-selected={on}
                     onClick={() => setSelId(e.id)}
                     onKeyDown={(ev) => ev.key === "Enter" && setSelId(e.id)}
-                    className={`cursor-pointer transition-colors ${on ? "bg-brand-cyan/10" : "hover:bg-brand-navy/[0.03]"}`}
+                    className={`cursor-pointer transition-colors ${on ? "bg-brand-cyan/10" : "hover:bg-brand-navy/3"}`}
                   >
                     <td className="whitespace-nowrap px-2.5 py-2.5 text-brand-gray">{e.time}</td>
                     <td className="whitespace-nowrap px-2.5 py-2.5">{e.user}</td>
